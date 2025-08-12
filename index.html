@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Micro Learn - Home Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Micro Learn</h1>
+    <nav>
+      <a href="index.html" class="active" aria-current="page">Home</a>
+      <a href="lessons.html">Lessons</a>
+      <a href="profile.html">Profile</a>
+      <a href="login.html">Login / Signup</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="dashboard">
+      <h2 id="welcomeMessage">Welcome, Guest!</h2>
+      <div class="stats">
+        <div class="stat-box">
+          <h3 id="totalLessons">0</h3>
+          <p>Total Lessons</p>
+        </div>
+        <div class="stat-box">
+          <h3 id="completedLessons">0</h3>
+          <p>Lessons Completed</p>
+        </div>
+      </div>
+
+      <div class="quick-links">
+        <a href="lessons.html" class="btn">Browse Lessons</a>
+        <a href="profile.html" class="btn">View Profile</a>
+        <a href="login.html" class="btn" id="loginBtn">Login / Signup</a>
+        <button id="logoutBtn" class="btn" style="display:none;">Logout</button>
+      </div>
+
+      <section class="featured-lessons">
+        <h3>Featured Lessons</h3>
+        <ul id="featuredLessonsList">
+          <!-- Featured lessons will load here -->
+        </ul>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Micro Learn. All rights reserved.</p>
+  </footer>
+
+  <script src="home.js"></script>
+</body>
+</html>

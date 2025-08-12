@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Micro Learn - Lesson Detail</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Micro Learn</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="lessons.html">Lessons</a>
+      <a href="profile.html">Profile</a>
+      <a href="login.html">Login / Signup</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="lesson-detail">
+      <h2 id="lessonTitle">Loading...</h2>
+      <p id="lessonDescription"></p>
+      
+      <div class="quiz-section">
+        <h3>Quick Quiz</h3>
+        <p id="quizQuestion">Loading question...</p>
+        <ul id="quizOptions"></ul>
+        <p id="quizFeedback" style="font-weight: bold; margin-top: 1rem;" aria-live="polite"></p>
+      </div>
+      
+      <button id="backBtn">Back to Lessons</button>
+      <main>
+        <section class="lesson-detail">
+          <h2 id="lessonTitle">Loading...</h2>
+          <p id="lessonDescription"></p>
+      
+          <button id="markCompletedBtn" style="display:none; margin-top: 1rem;">
+            Mark as Completed
+          </button>
+      
+          <p id="completionMessage" style="color: green; font-weight: bold; margin-top: 0.5rem;"></p>
+      
+          <div class="quiz-section">
+            <!-- existing quiz markup -->
+          </div>
+      
+          <button id="backBtn">Back to Lessons</button>
+        </section>
+      </main>
+      
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Micro Learn. All rights reserved.</p>
+  </footer>
+
+  <script src="js/lesson.js"></script>
+</body>
+</html>

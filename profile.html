@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Micro Learn - Profile</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Micro Learn</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="lessons.html">Lessons</a>
+      <a href="profile.html" class="active">Profile</a>
+      <a href="login.html">Login / Signup</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="profile-section">
+      <h2>Your Profile</h2>
+      <div id="profileInfo">
+        <p><strong>Name:</strong> <span id="userName">Guest</span></p>
+        <p><strong>Email:</strong> <span id="userEmail">Not logged in</span></p>
+      </div>
+      <button id="logoutBtn" style="display:none;">Logout</button>
+      <p id="profileMessage" style="color: green;"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Micro Learn. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
